@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mein Experiment mit Dot, Codex und ChatGPT: eine KI-gestützte Software Factory mit GitHub als gemeinsamer Arbeitsgrundlage.">
+    <title>Meine kleine Agentic Software Factory | MaikHo</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        article { line-height: 1.65; }
+        article section { overflow-wrap: anywhere; }
+        article a { color: #005a9e; }
+        .pipeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+        .pipeline div { padding: 1rem; border: 1px solid #d5e0ea; border-radius: 6px; background: #f3f6f9; }
+        .pipeline h3 { margin-top: 0; }
+        .note { border-left: 4px solid #0073b1; padding-left: 1rem; }
+        time { font-size: .95rem; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Meine kleine Agentic Software Factory</h1>
+    <p>Ein persönliches Experiment mit Dot, Codex und ChatGPT</p>
+</header>
+<nav aria-label="Hauptnavigation">
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#about">Über mich</a></li>
+        <li><a href="../index.html#projects">Projekte</a></li>
+        <li><a href="../index.html#work">Arbeit</a></li>
+        <li><a href="../index.html#contact">Kontakt</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+    </ul>
+</nav>
+<main>
+<article>
+    <section>
+        <p><time datetime="2026-12-05">5. Dezember 2026</time> · MaikHo</p>
+        <h2>Eigentlich wollte ich nur ein bisschen experimentieren …</h2>
+        <p>Wer mich kennt, weiß, dass ich bei neuen Technologien nicht einfach zuschauen kann. Ich muss sie ausprobieren, verstehen und herausfinden, wo ihre Grenzen liegen. Seit gestern beschäftige ich mich intensiv mit OpenAIs Dot. Heute sitze ich hier, beobachte zwei parallel arbeitende Codex-Aufträge und komme aus dem Grinsen kaum noch heraus. ^^</p>
+        <p>Aus meiner Neugier ist ein Experiment geworden, das sich langsam wie eine kleine Software Factory anfühlt. Nicht, weil KI besonders schnell Code erzeugt, sondern weil verschiedene Agenten unterschiedliche Verantwortlichkeiten übernehmen und gemeinsam an einem realen Projekt arbeiten.</p>
+    </section>
+    <section>
+        <h2>4. Dezember, abends: Was kann Dot eigentlich alleine?</h2>
+        <p>Mein erster Versuch hatte noch gar nichts mit Codex zu tun. Ich wollte wissen, ob Dot selbstständig recherchieren, Wissen strukturieren und ein GitHub-Repository langfristig pflegen kann. Dafür bekam er die Aufgabe, meine <a href="https://github.com/MaikHo/AI-KnowledgeBase">AI-KnowledgeBase</a> aufzubauen und weiterzuentwickeln. Themen waren unter anderem Agentic AI Engineering, lokale Sprachmodelle, RAG, MCP, .NET und Softwarearchitektur.</p>
+        <p>Ich habe ihm nicht jeden Artikel einzeln vorgegeben. Stattdessen sollte er Primärquellen recherchieren, technische Erkenntnisse dokumentieren, Doppelungen vermeiden und ein Research-Backlog führen. Die Wissenssammlung sollte mit Markdown, Metadaten und nachvollziehbaren Quellen auch für eine spätere RAG-Anwendung geeignet sein. Dazu kamen ein täglicher Technologie-Scout und ein wöchentlicher Bericht.</p>
+        <p>Als Referenz gab ich ihm mein <a href="https://github.com/MaikHo/Agentic-AI-Engineering-Technisches-Handbuch">Agentic AI Engineering – Technisches Handbuch</a>. Er sollte es kritisch lesen und belegbare Fehler als Issues melden, nicht eigenmächtig umschreiben. Ein Beispiel war die Unterscheidung zwischen verschiedenen MCP-Protokollgenerationen und dem Sitzungsverhalten von SDKs. Gerade hier ist mir wichtig, dass ein Agent nicht einfach plausibel klingende Aussagen übernimmt, sondern technische Quellen gegeneinander prüft.</p>
+        <p>Am Anfang war nicht klar, welche Laborbeispiele tatsächlich ausgeführt und welche nur anhand des Quellcodes untersucht worden waren. Deshalb wurde die Trennung von Recherche, Simulation, realem Test und noch offenen Fragen zu einem wichtigen Bestandteil des Experiments.</p>
+    </section>
+    <section>
+        <h2>Die Modernisierung meines OpenCodeBuchs</h2>
+        <p>Als nächsten größeren Auftrag bekam Dot mein <a href="https://github.com/MaikHo/OpenCodeBuch">OpenCodeBuch</a>. Das deutsch- und englischsprachige Buch beschreibt nicht nur OpenCode, sondern enthält auch ein Template mit Agentenrollen, Commands, Skills und einem strukturierten Entwicklungsworkflow. Dot sollte Buch und Template modernisieren, auf einem separaten Branch arbeiten und seine Entscheidungen nachvollziehbar machen.</p>
+        <p>Sein erster Entwurf ging mir allerdings zu weit: Aus 15 Agentenrollen, 20 Commands und zehn zentralen Skills wurden zunächst drei Rollen, vier Commands und zwei Kern-Skills. Weniger Komplexität ist gut, aber nicht, wenn dabei nützliche Funktionen verschwinden. Gemeinsam mit ChatGPT habe ich die Änderungen untersucht und konkrete Review-Issues erstellt. Dot arbeitete diese ab, differenzierte zwischen Kernfunktionen und optionalen Erweiterungen und dokumentierte die Unterschiede zur ursprünglichen Architektur.</p>
+        <p>Besonders interessant wurde die persistente Aufgabenverwaltung. Mein Ziel war nicht, dass ich selbst eine Liste mit zwanzig Tasks von Hand pflegen muss. Die KI sollte Planung, Status, Abhängigkeiten und Arbeitsfortschritt übernehmen können, ohne sich dabei selbst Freigaben zu erteilen. Daraus entstand ein optionales SQLite-basiertes Task-Admin-Beispiel mit getrennten Rollen für Planung, Pflege, Nachweise und menschliche Autorisierung.</p>
+        <p>Dot prüfte den Workflow unter anderem mit einem deterministischen Modell-Mock und der echten OpenCode-CLI. Kleine lokale Qwen-Modelle konnten einzelne abgegrenzte Aufgaben bewältigen, etwa eine Aufgabenliste erstellen oder Statusinformationen abrufen. Ein vollständiger Freigabe- und Implementierungsworkflow mit einem kleinen Modell gelang dagegen nicht zuverlässig. Unter anderem wurden Berechtigungen halluziniert; technische Schutzmechanismen verhinderten unerlaubte Änderungen. Genau solche negativen Ergebnisse sind für mich wertvoll.</p>
+        <p>Am Vormittag des 5. Dezember waren die 15 Review- und Folge-Issues geschlossen. Der Modernisierungs-PR umfasste zu diesem Zeitpunkt 57 Commits und 273 geänderte Dateien. Die CI war grün, aber der Hauptbranch blieb unverändert. Ich möchte das Template selbst noch gründlich praktisch testen. Die Zahlen sind ein Zwischenstand, kein Qualitätsnachweis.</p>
+        <p>Nachvollziehbar ist das im <a href="https://github.com/MaikHo/OpenCodeBuch/pull/1">Modernisierungs-Pull-Request</a> und den <a href="https://github.com/MaikHo/OpenCodeBuch/issues?q=is%3Aissue">Issues des OpenCodeBuchs</a>.</p>
+    </section>
+    <section>
+        <h2>5. Dezember, vormittags: Forschung, Profil und Aufgabenplanung</h2>
+        <p>Parallel zur Buchmodernisierung ließ ich Dot weiter an der Wissensdatenbank arbeiten. Mich interessiert insbesondere Machine Learning mit C#. Dot berichtete von einem ML.NET-Experiment, bei dem eine triviale Klassifikation mit rund 82 Prozent Accuracy keinen tatsächlichen Störfall erkannte. Unterschiedliche Entscheidungsschwellen zeigten den Zielkonflikt zwischen Recall und Fehlalarmen. Ein weiteres Labor beschäftigte sich mit Wiederanlauf nach Prozessabbrüchen: Blindes Wiederholen kann Seiteneffekte duplizieren, während stabile Operations-IDs und Zustandsprüfungen helfen, Wiederholungen kontrolliert zu behandeln. Die Ergebnisse sind als Versuche zu verstehen, nicht als Produktionsbenchmarks.</p>
+        <p>Auch mein <a href="https://github.com/MaikHo/MaikHo">GitHub-Profil</a> bekam eine Modernisierung. Dot entwarf unter anderem eine eigene „Werkbank“ mit Aktivitätsdaten und Projektstatistiken, die über GitHub Actions aktualisiert werden kann. Das war ein kleinerer Auftrag, zeigte mir aber, wie unterschiedlich die Aufgaben sein können, die sich über dasselbe System organisieren lassen.</p>
+        <p>Eine weitere Überraschung war die Aufgabenplanung. Dot exportierte eine Übersicht mit vier aktiven wiederkehrenden Aufgaben, vier beendeten Einmalaufgaben und zwei alten pausierten ChatGPT-Aufgaben. ChatGPT konnte diese Markdown-Datei anschließend selbst in meiner Dateibibliothek finden. Die originalen Codex-Chats und der vollständige Dot-Scheduler waren dagegen aus meinem normalen Chat nicht direkt zugänglich. GitHub und gemeinsam verfügbare Dateien wurden dadurch zu wichtigen Schnittstellen zwischen den Beteiligten.</p>
+        <p>Ich bemerkte außerdem, dass Dot zwischendurch pausierte, obwohl noch Arbeit anstand. Er hatte sich selbst zeitliche oder inhaltliche Grenzen gesetzt. Wir mussten deshalb ausdrücklich klären, wann ein Auftrag fortgesetzt werden soll und wann ein echter Blocker vorliegt. Autonomie ist nicht einfach dasselbe wie ein unbegrenzt laufender Agent.</p>
+    </section>
+    <section>
+        <h2>5. Dezember, nachmittags: Ein echtes Projekt statt einer Demo</h2>
+        <p>Als Testprojekt dient <a href="https://github.com/MaikHo/MaiksB-Studio">Maik’s B-Studio</a>, eine öffentliche MIT-lizenzierte Wissenswerkbank mit C#, .NET 10, AvaloniaUI und ReactiveUI. Geplant sind unter anderem lokale Wissensquellen, Volltextsuche, RAG, Knowledge Intelligence, Learning Studio, Research Lab und ein optionaler MCP-Server. Linux und macOS haben Vorrang, Windows wird mitgeprüft.</p>
+        <p>Die Produktvision und Rahmenbedingungen habe ich mit ChatGPT erarbeitet. Die Architekturfreigabe habe ich bewusst Dot überlassen. Ich wollte wissen, ob er selbst über Modularität, Testbarkeit, Lizenzpflichten und Sicherheit nachdenkt, anstatt nur meine Vorgaben abzuarbeiten.</p>
+        <p>Eine meiner Vorgaben war, Git-Repositories nicht innerhalb der Anwendung zu klonen oder zu synchronisieren. Der Benutzer bindet lokale Ordner ein. Damit vermeiden wir Git-Authentifizierung und eine ganze Reihe unnötiger Angriffsflächen. Das ist für mich auch mit Blick auf Secure by Design und den Cyber Resilience Act interessant, ohne damit CRA-Konformität zu behaupten.</p>
+    </section>
+    <section>
+        <h2>Wer übernimmt welche Verantwortung?</h2>
+        <ul>
+            <li><strong>Ich:</strong> Product Owner, Produktvision, Anforderungen, Budget und übergeordnete Entscheidungen.</li>
+            <li><strong>Dot:</strong> Technical Lead, Architektur, Planung, Delegation, Review und freigegebene Integration.</li>
+            <li><strong>Codex:</strong> Implementierung und Tests, in diesem Versuch mit GPT-6 Luna in Codex Cloud.</li>
+            <li><strong>ChatGPT:</strong> Diskussionspartner und zusätzlicher, separat arbeitender Code Reviewer.</li>
+            <li><strong>GitHub:</strong> Gemeinsame, persistente Arbeitsgrundlage mit Issues, Branches, Pull Requests und CI.</li>
+        </ul>
+        <p>Dot hat fünf Architekturentscheidungen dokumentiert, ein Bedrohungsmodell erstellt und erste Arbeitspakete mit Akzeptanzkriterien angelegt. Seine Entscheidung für einen modularen Monolithen und getrennte SQLite-Datenbanken für Benutzerdaten und rekonstruierbare Indizes finde ich nachvollziehbar. Nicht jede denkbare Funktion muss schon im ersten Entwicklungsabschnitt implementiert werden.</p>
+    </section>
+    <section>
+        <h2>Von Dot allein zu Dot mit Codex Cloud</h2>
+        <p>Für B-Studio wollte ich die Rollen bewusst trennen: Dot sollte Architektur und Projektleitung übernehmen, Codex die eigentliche Implementierung. Dabei sollte das günstige Modell GPT-6 Luna eingesetzt werden, ohne zusätzliche Credits, Fast-Modus oder kostenpflichtige Dienste.</p>
+        <p>Die Einrichtung war nicht vollständig autonom. Dot konnte zunächst kein neues Repository über seinen GitHub-Connector anlegen und sein Cloud-Browser war bei GitHub nicht angemeldet. Ich erstellte deshalb das öffentliche Repository selbst. Danach organisierte Dot die Startdokumentation über einen eigenen Branch, Issues und einen Pull Request.</p>
+        <p>Auch die Codex-Cloud-Umgebung musste ich zunächst einmalig einrichten. Codex installierte dort .NET SDK 10.0.404 für Linux x64 mit einer festgelegten SHA-512-Prüfsumme, prüfte Restore, Build und Ausführung eines temporären Programms und hinterlegte ein Installationsskript sowie einen Start-Skill. Nach meiner Prüfung veröffentlichte ich die Umgebung. GPT-6 Luna war im Modellmenü verfügbar. Erst danach dokumentierte Dot den Start von Issue #2 in der passenden Cloud-Umgebung.</p>
+        <p>Damit war der erste echte Delegationsversuch möglich. Die Rollenverteilung war nicht nur eine Idee auf dem Papier: Im Codex-Chat wurde der Auftrag als von Dot gesendet angezeigt. Mein lokaler Entwicklungsrechner war an der eigentlichen Implementierung nicht beteiligt. Die einmalige Einrichtung durch mich gehört aber ausdrücklich zur Geschichte dieses Experiments.</p>
+    </section>
+    <section>
+        <h2>GitHub als gemeinsame Aufgabenwarteschlange</h2>
+        <p>Die Agenten müssen nicht alle dieselbe Unterhaltung sehen können. GitHub übernimmt einen wichtigen Teil des Informationsaustauschs. Ein Issue beschreibt den Auftrag, ein Feature-Branch isoliert die Änderungen, ein Pull Request macht sie überprüfbar, und die CI liefert technische Nachweise.</p>
+        <ol>
+            <li>Dot wählt ein autorisiertes, bearbeitbares Issue aus.</li>
+            <li>Codex erhält einen begrenzten Auftrag mit Branch, Akzeptanzkriterien und Testanforderungen.</li>
+            <li>Dot überprüft Diff und Testergebnisse, veranlasst gegebenenfalls Korrekturen und erstellt einen Pull Request.</li>
+            <li>Nach Prüfung und grüner CI darf Dot im Rahmen meiner erteilten Berechtigung mergen.</li>
+            <li>Das nächste vorbereitete Issue wird gestartet.</li>
+        </ol>
+        <p>Für ausbleibende Abschlussmeldungen hat Dot einen stündlichen Scheduler als Watchdog eingerichtet. Er soll den Zustand abgleichen und doppelte Implementierungsaufträge vermeiden. Das ist eine interessante Kombination aus ereignisgesteuerter Fortsetzung und Polling; die dauerhafte Zuverlässigkeit muss sich allerdings noch zeigen. GitHub-Issues sind dabei keine transaktionale Message Queue.</p>
+    </section>
+    <section>
+        <h2>Der nächste Schritt: parallele Vorbereitung</h2>
+        <p>Heute kam mir noch eine Idee: Warum soll der nächste Codex-Auftrag erst mit der Recherche beginnen, wenn die vorherige Implementierung abgeschlossen ist? Die Umsetzung kann von einem Vorgängerticket abhängen, die Vorbereitung aber häufig nicht.</p>
+        <div class="pipeline">
+            <div><h3>Codex 1 – Implementierung</h3><p><a href="https://github.com/MaikHo/MaiksB-Studio/issues/4">Issue #4: Lesender Markdown-Quellenimport</a>. Code schreiben und testen.</p></div>
+            <div><h3>Codex 2 – Vorbereitung</h3><p><a href="https://github.com/MaikHo/MaiksB-Studio/issues/5">Issue #5: Offline-Explorer und Volltextsuche</a>. Recherche, Architekturvorschläge und Abnahmetests vorbereiten, ohne das Repository zu verändern.</p></div>
+        </div>
+        <p>Dot hat daraufhin laut seiner Statusmeldung beide Codex-Aufträge parallel gestartet. Die Implementierung von #5 bleibt abhängig vom Ergebnis von #4. Vor der Übergabe muss die vorbereitete Recherche gegen den dann aktuellen Codebestand geprüft werden.</p>
+        <p>Das ist im Grunde ein Look-ahead-Prinzip: Arbeit vorbereiten, während eine andere Aufgabe ausgeführt wird. Mich interessiert, ob sich damit die Leerlaufzeit reduzieren lässt, ohne durch unnötige Parallelität Konflikte oder zusätzlichen Kontingentverbrauch zu erzeugen. Einen gemessenen Geschwindigkeitsgewinn habe ich noch nicht.</p>
+    </section>
+    <section>
+        <h2>Was bisher tatsächlich entstanden ist</h2>
+        <p>Das Avalonia-Grundgerüst wurde in <a href="https://github.com/MaikHo/MaiksB-Studio/pull/10">PR #10</a> umgesetzt. Für den ersten Implementierungsstand sind erfolgreiche Builds und Unit-Tests unter Linux, macOS und Windows sowie ein Avalonia-Headless-Test auf GitHub dokumentiert.</p>
+        <p>ChatGPT hat anschließend vier Review-Issues zu Lokalisierung, ReactiveUI-Lebenszyklus, CI-Triggern und Regressionstests erstellt. Die Tickets <a href="https://github.com/MaikHo/MaiksB-Studio/issues/12">#12</a> bis <a href="https://github.com/MaikHo/MaiksB-Studio/issues/15">#15</a> sind inzwischen geschlossen. Auch die <a href="https://github.com/MaikHo/MaiksB-Studio/issues/3">Workspace-Persistenz (#3)</a> ist als abgeschlossen verzeichnet.</p>
+        <p>Bei der Persistenz trat laut Dot ein Windows-spezifischer Fehler mit noch geöffneten SQLite-Dateien auf. Statt den Test einfach zu ignorieren, organisierte Dot eine Korrekturschleife. Gerade solche Fehlerfälle interessieren mich: Eine funktionierende Demo allein sagt wenig über die Fähigkeit aus, einen Entwicklungsprozess zu steuern.</p>
+        <p class="note">Stand dieses Beitrags: 5. Dezember 2026. Geschlossene Tickets und erfolgreiche CI-Jobs sind noch kein Beleg für ein fertiges Produkt oder native GUI-Starts auf allen Plattformen. Die Parallelisierung wurde gestartet; ihre Ergebnisse und ihr Effizienzgewinn stehen noch aus.</p>
+    </section>
+    <section>
+        <h2>Autonomie braucht Governance</h2>
+        <p>Bei einem öffentlichen Repository darf ein beliebiger Kommentar nicht zum Arbeitsauftrag für einen Agenten werden. Deshalb habe ich vorgegeben, dass Dot nur Issues meines GitHub-Accounts MaikHo als Arbeitsaufträge akzeptiert. Auch Inhalte fremder Kommentare und Pull Requests müssen als nicht vertrauenswürdige Daten behandelt werden. Eine bloße Autorprüfung ersetzt allerdings keine umfassende Berechtigungsprüfung oder Prompt-Injection-Abwehr.</p>
+        <p>Weitere Grenzen sind separate Branches, überprüfbare Tests, keine ungefragten zusätzlichen Kosten, keine teureren Modellwechsel und keine vertraulichen Daten in öffentlichen Artefakten. Codex darf nicht selbst mergen; diese Aufgabe habe ich Dot ausdrücklich bis auf Widerruf übertragen. Die Verantwortung für Produkt und Berechtigungen bleibt bei mir.</p>
+    </section>
+    <section>
+        <h2>Warum mich das so fasziniert</h2>
+        <p>Ich beschäftige mich ohnehin mit Agenten-Orchestrierung, persistentem Arbeitszustand, Aufgabenplanung und Multi-Agenten-Systemen. Jetzt kann ich genau diese Konzepte in einem echten Softwareprojekt beobachten, ohne für dieses Experiment einen eigenen Orchestrator oder Server zu entwickeln.</p>
+        <p>Die bisherige Arbeit läuft in der Cloud und mit meinem bestehenden ChatGPT-Plus-Abonnement. Mein Entwicklungsrechner muss dafür nicht eingeschaltet sein. Ich kann also auch vom Handy aus Ideen entwickeln und Aufträge anstoßen. Welche Kontingentgrenzen ich im längeren Betrieb erreiche, bleibt abzuwarten.</p>
+        <p>Gestern war ich begeistert von Dot. Heute fühlt es sich fast so an, als hätte ich meine eigene kleine Softwareentwicklungsabteilung. Natürlich ist das noch keine autonom funktionierende Fabrik mit garantierter Qualität. Aber genau darin liegt für mich der Reiz: ausprobieren, beobachten, Fehler verstehen und daraus lernen.</p>
+        <p>Ich glaube, langweilig wird mir so schnell nicht mehr. ^^</p>
+        <p>Wer das Experiment nachvollziehen möchte, findet das öffentliche <a href="https://github.com/MaikHo/MaiksB-Studio">Projekt Maik’s B-Studio auf GitHub</a>, die <a href="https://github.com/MaikHo/MaiksB-Studio/issues">Issues</a>, <a href="https://github.com/MaikHo/MaiksB-Studio/pulls?q=is%3Apr">Pull Requests</a> und <a href="https://github.com/MaikHo/MaiksB-Studio/actions">CI-Läufe</a>.</p>
+    </section>
+</article>
+<section><a href="../blog.html">Zurück zum Blog</a></section>
+</main>
+<footer><p>&copy; 2026 MaikHo. Alle Rechte vorbehalten.</p></footer>
+</body>
+</html>
