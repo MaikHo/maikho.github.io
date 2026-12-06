@@ -5,37 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Mein Experiment mit Dot, Codex und ChatGPT: eine KI-gestützte Software Factory mit GitHub als gemeinsamer Arbeitsgrundlage.">
     <title>Meine kleine Agentic Software Factory | MaikHo</title>
-    <link rel="stylesheet" href="../css/style.css">
-    <style>
-        article { line-height: 1.65; }
-        article section { overflow-wrap: anywhere; }
-        article a { color: #005a9e; }
-        .pipeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
-        .pipeline div { padding: 1rem; border: 1px solid #d5e0ea; border-radius: 6px; background: #f3f6f9; }
-        .pipeline h3 { margin-top: 0; }
-        .note { border-left: 4px solid #0073b1; padding-left: 1rem; }
-        time { font-size: .95rem; }
-    </style>
+    <link rel="stylesheet" href="/css/werkbank.css">
 </head>
-<body>
-<header>
-    <h1>Meine kleine Agentic Software Factory</h1>
-    <p>Ein persönliches Experiment mit Dot, Codex und ChatGPT</p>
+<body class="site">
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+    <div class="site-wrap site-header-inner">
+        <a class="site-brand" href="/">Maik Hoffmann</a>
+        <nav aria-label="Hauptnavigation">
+            <ul>
+                <li><a href="/lebenslauf.html">Lebenslauf</a></li>
+                <li><a href="/#projekte">Projekte</a></li>
+                <li><a href="/blog.html">Blog</a></li>
+                <li><a href="/#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
-<nav aria-label="Hauptnavigation">
-    <ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../index.html#about">Über mich</a></li>
-        <li><a href="../index.html#projects">Projekte</a></li>
-        <li><a href="../index.html#work">Arbeit</a></li>
-        <li><a href="../index.html#contact">Kontakt</a></li>
-        <li><a href="../blog.html">Blog</a></li>
-    </ul>
-</nav>
-<main>
-<article>
+<main id="inhalt" class="site-wrap reading" tabindex="-1">
+<article class="article-content">
+    <header class="article-header">
+        <h1>Meine kleine Agentic Software Factory</h1>
+        <p>Ein persönliches Experiment mit Dot, Codex und ChatGPT</p>
+    </header>
     <section>
-        <p><time datetime="2026-12-05">5. Dezember 2026</time> · MaikHo</p>
+        <p class="meta"><time datetime="2026-12-05">5. Dezember 2026</time> · MaikHo</p>
         <h2>Eigentlich wollte ich nur ein bisschen experimentieren …</h2>
         <p>Wer mich kennt, weiß, dass ich bei neuen Technologien nicht einfach zuschauen kann. Ich muss sie ausprobieren, verstehen und herausfinden, wo ihre Grenzen liegen. Seit gestern beschäftige ich mich intensiv mit OpenAIs Dot. Heute sitze ich hier, beobachte zwei parallel arbeitende Codex-Aufträge und komme aus dem Grinsen kaum noch heraus. ^^</p>
         <p>Aus meiner Neugier ist ein Experiment geworden, das sich langsam wie eine kleine Software Factory anfühlt. Nicht, weil KI besonders schnell Code erzeugt, sondern weil verschiedene Agenten unterschiedliche Verantwortlichkeiten übernehmen und gemeinsam an einem realen Projekt arbeiten.</p>
@@ -103,8 +97,8 @@
         <h2>Der nächste Schritt: parallele Vorbereitung</h2>
         <p>Heute kam mir noch eine Idee: Warum soll der nächste Codex-Auftrag erst mit der Recherche beginnen, wenn die vorherige Implementierung abgeschlossen ist? Die Umsetzung kann von einem Vorgängerticket abhängen, die Vorbereitung aber häufig nicht.</p>
         <div class="pipeline">
-            <div><h3>Codex 1 – Implementierung</h3><p><a href="https://github.com/MaikHo/MaiksB-Studio/issues/4">Issue #4: Lesender Markdown-Quellenimport</a>. Code schreiben und testen.</p></div>
-            <div><h3>Codex 2 – Vorbereitung</h3><p><a href="https://github.com/MaikHo/MaiksB-Studio/issues/5">Issue #5: Offline-Explorer und Volltextsuche</a>. Recherche, Architekturvorschläge und Abnahmetests vorbereiten, ohne das Repository zu verändern.</p></div>
+            <div class="pipeline-step"><h3>Codex 1 – Implementierung</h3><p><a href="https://github.com/MaikHo/MaiksB-Studio/issues/4">Issue #4: Lesender Markdown-Quellenimport</a>. Code schreiben und testen.</p></div>
+            <div class="pipeline-step"><h3>Codex 2 – Vorbereitung</h3><p><a href="https://github.com/MaikHo/MaiksB-Studio/issues/5">Issue #5: Offline-Explorer und Volltextsuche</a>. Recherche, Architekturvorschläge und Abnahmetests vorbereiten, ohne das Repository zu verändern.</p></div>
         </div>
         <p>Dot hat daraufhin laut seiner Statusmeldung beide Codex-Aufträge parallel gestartet. Die Implementierung von #5 bleibt abhängig vom Ergebnis von #4. Vor der Übergabe muss die vorbereitete Recherche gegen den dann aktuellen Codebestand geprüft werden.</p>
         <p>Das ist im Grunde ein Look-ahead-Prinzip: Arbeit vorbereiten, während eine andere Aufgabe ausgeführt wird. Mich interessiert, ob sich damit die Leerlaufzeit reduzieren lässt, ohne durch unnötige Parallelität Konflikte oder zusätzlichen Kontingentverbrauch zu erzeugen. Einen gemessenen Geschwindigkeitsgewinn habe ich noch nicht.</p>
@@ -132,6 +126,11 @@
 </article>
 <section><a href="../blog.html">Zurück zum Blog</a></section>
 </main>
-<footer><p>&copy; 2026 MaikHo. Alle Rechte vorbehalten.</p></footer>
+<footer class="site-footer">
+    <div class="site-wrap">
+        <p>&copy; 2026 MaikHo. Alle Rechte vorbehalten.</p>
+        <a href="/impressum.html">Impressum</a>
+    </div>
+</footer>
 </body>
 </html>

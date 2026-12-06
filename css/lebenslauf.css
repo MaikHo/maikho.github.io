@@ -1,0 +1,122 @@
+.cv-stationen {
+  margin-block: 0 1.5rem;
+}
+
+.cv-stationen > div {
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.3fr) 1fr;
+  gap: 0.3rem 1.25rem;
+  padding-block: 0.75rem;
+}
+
+.cv-stationen dt {
+  font-weight: 600;
+}
+
+.cv-stationen dd {
+  margin: 0;
+}
+
+.cv-projekte li + li {
+  margin-block-start: 0.5rem;
+}
+
+@media (max-width: 35rem) {
+  .cv-stationen > div {
+    grid-template-columns: 1fr;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 16mm 18mm;
+}
+
+@media print {
+  html, body.site {
+    background: white;
+    color: #141414;
+  }
+
+  .site-header, .site-footer, .skip-link {
+    display: none !important;
+  }
+
+  .site main.site-wrap.reading {
+    display: block;
+    inline-size: auto;
+    max-inline-size: none;
+    outline: none;
+    margin: 0;
+    padding: 0;
+    font: 10.5pt/1.35 system-ui, sans-serif;
+  }
+
+  main .cv-intro {
+    margin: 0 0 11pt;
+    padding: 0 0 9pt;
+    border: 0;
+    border-bottom: 0.7pt solid #767676;
+  }
+
+  main .cv-intro .eyebrow {
+    color: #141414;
+    font-size: 9pt;
+  }
+
+  .site main.reading :is(h1, h2, h3, p, a) {
+    color: inherit;
+  }
+
+  .site main.reading :is(h1, h2, h3) {
+    break-after: avoid-page;
+    letter-spacing: normal;
+    line-height: 1.2;
+    text-wrap: wrap;
+  }
+
+  .site main.reading h1 {
+    margin: 3pt 0 5pt;
+    font-size: 21pt;
+  }
+
+  .site main.reading h2 {
+    margin: 10pt 0 4pt;
+    font-size: 14pt;
+  }
+
+  .site main.reading h3 {
+    margin: 7pt 0 3pt;
+    font-size: 11pt;
+  }
+
+  main section {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+    break-inside: avoid-page;
+  }
+
+  .site main.reading :is(p, .cv-stationen, .cv-projekte) {
+    margin: 0;
+    orphans: 3;
+    widows: 3;
+  }
+
+  .cv-stationen > div {
+    grid-template-columns: 56pt 1fr;
+    column-gap: 9pt;
+    padding-block: 1pt;
+    break-inside: avoid-page;
+  }
+
+  main .cv-projekte {
+    padding-inline-start: 14pt;
+  }
+
+  .cv-projekte li + li {
+    margin-block-start: 2pt;
+  }
+}
