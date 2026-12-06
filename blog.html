@@ -4,33 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Maiks Blog – Softwareentwicklung und KI</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="/css/werkbank.css">
 </head>
-<body>
-    <header>
-        <h1>MaikHo</h1>
-        <p>Softwareentwickler | Open-Source-Enthusiast | Tech-Liebhaber</p>
+<body class="site">
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+    <header class="site-header">
+        <div class="site-wrap site-header-inner">
+            <a class="site-brand" href="/">Maik Hoffmann</a>
+            <nav aria-label="Hauptnavigation">
+                <ul>
+                    <li><a href="/lebenslauf.html">Lebenslauf</a></li>
+                    <li><a href="/#projekte">Projekte</a></li>
+                    <li><a href="/blog.html" aria-current="page">Blog</a></li>
+                    <li><a href="/#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#about">Über mich</a></li>
-            <li><a href="index.html#projects">Projekte</a></li>
-            <li><a href="index.html#work">Arbeit</a></li>
-            <li><a href="index.html#contact">Kontakt</a></li>
-            <li><a href="blog.html" aria-current="page">Blog</a></li>
-        </ul>
-    </nav>
-        
-    <main>
+
+    <main id="inhalt" class="site-wrap blog-list" tabindex="-1">
         <section>
-            <h2>Maiks Blog</h2>
+            <h1>Maiks Blog</h1>
             <p>Persönliche Erfahrungsberichte, technische Experimente und Anleitungen rund um Softwareentwicklung, .NET und KI.</p>
         </section>
         <section>
             <h2><a href="blog/AgenticSoftwareFactory.html">Meine kleine Agentic Software Factory</a></h2>
-            <p><time datetime="2026-12-05">5. Dezember 2026</time> · Agentic AI, Software Engineering</p>
+            <p class="meta"><time datetime="2026-12-05">5. Dezember 2026</time> · Agentic AI, Software Engineering</p>
             <p>Von der ersten Wissensrecherche über die Modernisierung des OpenCodeBuchs bis zur parallelen Codex-Orchestrierung: mein Erfahrungsbericht über zwei Tage mit Dot, ChatGPT und GitHub.</p>
             <p><a href="blog/AgenticSoftwareFactory.html">Artikel lesen</a></p>
         </section>
@@ -41,8 +40,11 @@
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 MaikHo. Alle Rechte vorbehalten.</p>
+    <footer class="site-footer">
+        <div class="site-wrap">
+            <p>&copy; 2026 MaikHo. Alle Rechte vorbehalten.</p>
+            <a href="/impressum.html">Impressum</a>
+        </div>
     </footer>
 </body>
 </html>
