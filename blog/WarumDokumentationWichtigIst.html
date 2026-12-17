@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Warum fehlende Dokumentation irgendwann jeden Entwickler einholt · Maik Hoffmann</title>
+    <meta name="description" content="Fehlende Dokumentation kostet Zeit, produziert Fehler und gefährdet den Erhalt von Unternehmenswissen. Warum Dokumentation für mich ein Bestandteil professioneller Softwareentwicklung ist und weshalb künstliche Intelligenz ihre Bedeutung zusätzlich verstärkt.">
+    <link rel="stylesheet" href="/css/werkbank.css">
+</head>
+<body class="site">
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+    <div class="site-wrap site-header-inner">
+        <a class="site-brand" href="/">Maik Hoffmann</a>
+        <nav aria-label="Hauptnavigation">
+            <ul>
+                <li><a href="/profil.html">Maiks Profil</a></li>
+                <li><a href="/lebenslauf.html">Lebenslauf</a></li>
+                <li><a href="/#projekte">Projekte</a></li>
+                <li><a href="/blog.html" aria-current="location">Blog</a></li>
+                <li><a href="/#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main class="site-wrap reading" id="inhalt" tabindex="-1">
+    <article class="article-content">
+        <header class="article-header">
+            <h1>Warum fehlende Dokumentation irgendwann jeden Entwickler einholt</h1>
+            <p>Gedanken und Erfahrungen aus der Softwareentwicklung</p>
+            <p class="meta"><time datetime="2026-12-17">17. Dezember 2026</time> · Maik Hoffmann · Entwicklungskultur</p>
+        </header>
+        <section>
+        <p>Dokumentation gehört vermutlich zu den Aufgaben in der Softwareentwicklung, die am häufigsten verschoben werden. Die Software muss fertig werden, der nächste Fehler wartet bereits und neue Anforderungen stehen vor der Tür.</p>
+        <p>„Das dokumentieren wir später.“</p>
+        <p>Doch wann ist eigentlich später?</p>
+        <p>Je länger ich mich mit Softwareentwicklung beschäftige, desto deutlicher wird mir, welchen Stellenwert eine vernünftige Dokumentation hat. Nicht nur für andere Entwickler, sondern auch für mich selbst.</p>
+    </section>
+    <section>
+        <h2>Das eigene Gedächtnis ist keine Dokumentation</h2>
+        <p>Während der Entwicklung einer Anwendung wissen wir meistens sehr genau, warum wir bestimmte Entscheidungen getroffen haben.</p>
+        <p>Wir kennen die Zusammenhänge, verstehen die Architektur und wissen, warum eine bestimmte Methode genau so implementiert wurde.</p>
+        <p>Doch was passiert sechs Monate später?</p>
+        <p>Warum habe ich diese Schnittstelle so aufgebaut? Warum gibt es diese zusätzliche Prüfung? Weshalb darf diese Methode nicht direkt aufgerufen werden? Welche Alternativen hatte ich damals untersucht?</p>
+        <p>Selbst wenn ich meinen eigenen Code geschrieben habe, kann ich nicht davon ausgehen, dass ich mich Jahre später noch an sämtliche Hintergründe erinnere.</p>
+        <p>Der Quellcode zeigt mir, <strong>was passiert</strong>. Er erklärt mir aber nicht zwangsläufig, <strong>warum etwas so umgesetzt wurde</strong>.</p>
+        <p>Genau hier beginnt für mich der eigentliche Wert einer technischen Dokumentation.</p>
+    </section>
+    <section>
+        <h2>Fehlende Dokumentation kostet Zeit und Geld</h2>
+        <p>Stellen wir uns einen neuen Mitarbeiter vor, der sich in eine bestehende Software einarbeiten soll.</p>
+        <p>Er benötigt Informationen über die Architektur, die Datenbank, die fachlichen Zusammenhänge, die Entwicklungsumgebung und die vorhandenen Schnittstellen.</p>
+        <p>Sind diese Informationen nicht dokumentiert, bleiben ihm im Wesentlichen drei Möglichkeiten:</p>
+        <ul>
+            <li>Er durchsucht den vorhandenen Quellcode.</li>
+            <li>Er fragt seine Kollegen.</li>
+            <li>Er versucht, sich die Zusammenhänge durch eigene Experimente zu erschließen.</li>
+        </ul>
+        <p>Alle drei Möglichkeiten kosten Zeit. Teilweise nicht nur seine eigene, sondern auch die seiner Kollegen.</p>
+        <p>Besonders schwierig wird es, wenn bestimmte Entscheidungen oder fachliche Zusammenhänge nur einer einzigen Person bekannt sind.</p>
+        <p>Was passiert, wenn diese Person im Urlaub ist, krank wird, in den Ruhestand geht oder das Unternehmen verlässt?</p>
+        <p>Das Problem ist nicht, dass dieser Mitarbeiter über besonders viel Wissen verfügt. Das Problem ist, dass dieses Wissen unter Umständen nicht unabhängig von ihm verfügbar ist.</p>
+    </section>
+    <section>
+        <h2>Fehlende Dokumentation produziert Fehler</h2>
+        <p>Eine fehlende Dokumentation ist nicht nur ein organisatorisches Problem. Sie kann unmittelbare technische Auswirkungen haben.</p>
+        <p>Ein Entwickler verändert eine Methode, ohne ihre ursprüngliche Bedeutung vollständig zu kennen. Eine Datenbankspalte wird anders interpretiert, als sie fachlich vorgesehen war. Eine Schnittstelle wird verändert, ohne sämtliche beteiligten Systeme zu berücksichtigen.</p>
+        <p>Die Software lässt sich möglicherweise weiterhin kompilieren. Vielleicht bestehen sogar sämtliche vorhandenen Tests.</p>
+        <p>Trotzdem kann die Änderung fachlich falsch sein.</p>
+        <p>Gerade bei gewachsenen Anwendungen ist es deshalb wichtig, nicht nur den technischen Aufbau, sondern auch die fachlichen Zusammenhänge und die Gründe für bestimmte Entscheidungen zu dokumentieren.</p>
+    </section>
+    <section>
+        <h2>Der Branchenwechsel hat mir das noch deutlicher gemacht</h2>
+        <p>In meiner bisherigen beruflichen Laufbahn habe ich mich unter anderem mit industrieller Softwareentwicklung, Maschinenkommunikation und digitalen Fertigungsprozessen beschäftigt.</p>
+        <p>Mit meinem Wechsel in die Schweinezucht hat sich mein fachliches Umfeld grundlegend verändert.</p>
+        <p>Die Programmiersprache C# ist dieselbe geblieben. SQL ist weiterhin SQL. Auch die grundsätzlichen Prinzipien der Softwareentwicklung haben sich nicht verändert.</p>
+        <p>Doch das Fachwissen ist ein vollkommen anderes.</p>
+        <p>Eine Datenbankabfrage technisch korrekt zu formulieren bedeutet noch lange nicht, dass ihr Ergebnis fachlich richtig interpretiert wird.</p>
+        <p>Tabellen, Spalten und Beziehungen lassen sich technisch analysieren. Ihre fachliche Bedeutung ergibt sich jedoch nicht zwangsläufig aus dem Datenbankschema.</p>
+        <p>Das hat mir noch einmal verdeutlicht, wie wichtig die Unterscheidung zwischen technischem und fachlichem Wissen ist.</p>
+        <p>Beides muss erhalten und zugänglich gemacht werden.</p>
+    </section>
+    <section>
+        <h2>Und jetzt kommt auch noch die künstliche Intelligenz hinzu</h2>
+        <p>Mit dem zunehmenden Einsatz von KI in der Softwareentwicklung bekommt Dokumentation aus meiner Sicht eine zusätzliche Bedeutung.</p>
+        <p>Ein KI-Agent kann Quellcode analysieren, Dateien durchsuchen, Datenbankstrukturen untersuchen und technische Zusammenhänge erkennen.</p>
+        <p>Was er jedoch nicht zuverlässig wissen kann, sind Informationen, die nirgendwo festgehalten wurden.</p>
+        <p>Warum wurde eine bestimmte Architektur gewählt? Welche fachlichen Sonderfälle müssen berücksichtigt werden? Welche Änderungen sind ausdrücklich nicht erlaubt? Welche Annahmen gelten für eine Schnittstelle?</p>
+        <p>Fehlen diese Informationen, besteht die Gefahr, dass eine KI plausible, aber falsche Schlussfolgerungen zieht.</p>
+        <p>Das ist übrigens kein ausschließliches Problem künstlicher Intelligenz. Ein menschlicher Entwickler steht grundsätzlich vor derselben Herausforderung.</p>
+        <p><strong>KI macht vorhandene Dokumentationsprobleme nicht überflüssig. Sie kann deren Auswirkungen sogar verstärken.</strong></p>
+        <p>Gleichzeitig bietet KI uns die Möglichkeit, bestehendes Wissen wesentlich einfacher aufzubereiten, zu strukturieren und zugänglich zu machen.</p>
+        <p>Die fachliche Richtigkeit muss dabei weiterhin überprüft werden.</p>
+    </section>
+    <section>
+        <h2>Dokumentation muss Teil der Entwicklung sein</h2>
+        <p>Ich halte wenig davon, Dokumentation grundsätzlich als separate Aufgabe zu betrachten, die irgendwann nach Abschluss der eigentlichen Entwicklung erledigt werden soll.</p>
+        <p>Für mich gehört sie zum Entwicklungsprozess.</p>
+        <p>Dazu zählen beispielsweise:</p>
+        <ul>
+            <li>Eine verständliche Beschreibung der Architektur.</li>
+            <li>Die Begründung wichtiger technischer Entscheidungen.</li>
+            <li>Eine nachvollziehbare Beschreibung von Schnittstellen.</li>
+            <li>Die Dokumentation fachlicher Zusammenhänge.</li>
+            <li>Anleitungen zum Einrichten, Erstellen und Testen einer Anwendung.</li>
+            <li>Die Protokollierung relevanter Änderungen und Erkenntnisse.</li>
+        </ul>
+        <p>Das bedeutet nicht, dass jede einzelne Codezeile erklärt werden muss.</p>
+        <p>Verständlicher Code ist weiterhin wichtig. Eine Dokumentation soll ihn ergänzen und nicht seine mangelnde Verständlichkeit kompensieren.</p>
+        <p>Auch eine umfangreiche, aber veraltete Dokumentation kann problematisch sein. Sie vermittelt möglicherweise eine Sicherheit, die tatsächlich nicht mehr vorhanden ist.</p>
+        <p>Entscheidend ist deshalb nicht die Menge der Dokumentation, sondern ihre Qualität, Aktualität und Nutzbarkeit.</p>
+    </section>
+    <section>
+        <h2>Warum ich mich auch privat damit beschäftige</h2>
+        <p>Das Thema begleitet mich mittlerweile auch außerhalb meiner beruflichen Tätigkeit.</p>
+        <p>In verschiedenen eigenen Projekten beschäftige ich mich damit, wie technisches Wissen dauerhaft gespeichert, strukturiert, durchsucht und weitergegeben werden kann.</p>
+        <p>Daraus sind unter anderem folgende Projekte entstanden:</p>
+        <ul>
+            <li><a href="https://github.com/MaikHo/SoftwareLogBook">SoftwareLogBook</a> – ein Konzept zur nachvollziehbaren Dokumentation von Software und ihrer Entwicklungsgeschichte.</li>
+            <li><a href="https://github.com/MaikHo/MaiksB-Studio">Maik’s B-Studio</a> – eine lokale Wissenswerkbank zur Arbeit mit technischen Dokumenten.</li>
+            <li><a href="https://github.com/MaikHo/AI-KnowledgeBase">AI-KnowledgeBase</a> – eine Sammlung technischer Erkenntnisse, Untersuchungen und Experimente.</li>
+            <li><a href="https://github.com/MaikHo/OpenCodeBuch">OpenCodeBuch</a> – unter anderem zur Sicherung von Projektwissen bei der KI-gestützten Softwareentwicklung.</li>
+            <li><a href="https://github.com/MaikHo/Maiks-UI-Casebook">Maiks UI Casebook</a> – ein praxisorientiertes Nachschlagewerk für die Entwicklung von Benutzeroberflächen.</li>
+        </ul>
+        <p>Diese Projekte verfolgen unterschiedliche Ziele, haben aber einen gemeinsamen Hintergrund: Wissen soll nicht verloren gehen und nicht immer wieder neu erarbeitet werden müssen.</p>
+    </section>
+    <section>
+        <h2>Mein Fazit</h2>
+        <p>Dokumentation kann uns in vielen Situationen helfen und manchmal sogar vor erheblichen Problemen bewahren.</p>
+        <p>Denn:</p>
+        <ul>
+            <li>Fehlende Dokumentation kostet Zeit.</li>
+            <li>Fehlende Dokumentation produziert Fehler.</li>
+            <li>Fehlende Dokumentation erzeugt Abhängigkeiten.</li>
+            <li>Fehlende Dokumentation erschwert die Einarbeitung.</li>
+            <li>Fehlende Dokumentation behindert die Weiterentwicklung.</li>
+            <li>Fehlende Dokumentation gefährdet den Erhalt von Unternehmenswissen.</li>
+            <li>Fehlende Dokumentation erschwert den zuverlässigen Einsatz künstlicher Intelligenz.</li>
+        </ul>
+        <p>Dabei geht es mir nicht darum, Softwareentwicklung durch zusätzliche Bürokratie zu belasten.</p>
+        <p>Ganz im Gegenteil.</p>
+        <p>Eine vernünftige Dokumentation soll uns die Arbeit erleichtern, wiederkehrende Fragen vermeiden und uns ermöglichen, mehr Zeit mit der eigentlichen Weiterentwicklung unserer Software zu verbringen.</p>
+        <p><strong>Dokumentation ist für mich keine zusätzliche Leistung neben der Softwareentwicklung. Sie ist ein Bestandteil professioneller Softwareentwicklung.</strong></p>
+        <p>Und vielleicht sollten wir uns bei der nächsten Aufgabe, deren Dokumentation wir auf später verschieben wollen, einfach eine Frage stellen:</p>
+        <p><em>Würde ich diese Entscheidung auch dann treffen, wenn ich wüsste, dass ich die Software in zwei Jahren selbst wieder verstehen muss?</em></p>
+    </section>
+        <p><a href="/blog.html">Zurück zum Blog</a></p>
+    </article>
+</main>
+<footer class="site-footer">
+    <div class="site-wrap">
+        <p>© 2026 Maik Hoffmann</p>
+        <p><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></p>
+    </div>
+</footer>
+</body>
+</html>
