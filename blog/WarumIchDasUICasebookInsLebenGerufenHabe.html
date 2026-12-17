@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Warum ich Maik’s UI Casebook ins Leben gerufen habe · Maik Hoffmann</title>
+    <meta name="description" content="Warum reicht mir ein funktionierendes Codebeispiel nicht aus? Mit Maik’s UI Casebook möchte ich ein technisches Nachschlagewerk schaffen, das nicht nur zeigt, wie Benutzeroberflächen entwickelt werden, sondern auch erklärt, warum sie funktionieren – für Menschen und perspektivisch auch für KI-Agenten.">
+    <link rel="stylesheet" href="/css/werkbank.css">
+</head>
+<body class="site">
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+    <div class="site-wrap site-header-inner">
+        <a class="site-brand" href="/">Maik Hoffmann</a>
+        <nav aria-label="Hauptnavigation">
+            <ul>
+                <li><a href="/profil.html">Maiks Profil</a></li>
+                <li><a href="/lebenslauf.html">Lebenslauf</a></li>
+                <li><a href="/#projekte">Projekte</a></li>
+                <li><a href="/blog.html" aria-current="location">Blog</a></li>
+                <li><a href="/#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main class="site-wrap reading" id="inhalt" tabindex="-1">
+    <article class="article-content">
+        <header class="article-header">
+            <h1>Warum ich Maik’s UI Casebook ins Leben gerufen habe</h1>
+            <p><em>Über die Suche nach technischen Antworten, verständlichen Beispielen und dem Wissen hinter einer Benutzeroberfläche.</em></p>
+            <p class="meta"><time datetime="2026-12-17">17. Dezember 2026</time> · Maik Hoffmann · Projektgeschichten</p>
+        </header>
+        <section>
+        <p>Wer sich intensiver mit der Entwicklung von Benutzeroberflächen beschäftigt, kennt vermutlich folgende Situation:</p>
+        <p>Man möchte eine bestimmte Funktion umsetzen, öffnet die Dokumentation eines Frameworks, durchsucht GitHub, schaut sich verschiedene Beispiele an und findet irgendwann eine Lösung.</p>
+        <p>Die Lösung funktioniert vielleicht sogar auf Anhieb.</p>
+        <p>Aber hat man wirklich verstanden, warum sie funktioniert?</p>
+        <p>Genau diese Frage beschäftigt mich bei der Softwareentwicklung immer wieder. Ich möchte nicht einfach nur wissen, welchen Code ich schreiben muss, damit etwas funktioniert. Ich möchte auch verstehen, was im Hintergrund passiert.</p>
+        <p>Aus diesem Grund habe ich Maik’s UI Casebook ins Leben gerufen.</p>
+    </section>
+    <section>
+        <h2>Zwischen Dokumentation und tatsächlicher Anwendung</h2>
+        <p>Mit AvaloniaUI steht uns ein leistungsfähiges Framework zur plattformübergreifenden Entwicklung von Benutzeroberflächen zur Verfügung.</p>
+        <p>Die offizielle Dokumentation, der öffentlich zugängliche Quellcode und die zahlreichen Beispiele bieten bereits eine gute Grundlage.</p>
+        <p>Trotzdem gibt es für mich einen Unterschied zwischen einer technischen Referenz und einem praxisorientierten Nachschlagewerk.</p>
+        <p>Eine technische Referenz erklärt beispielsweise, welche Properties, Methoden und Events ein Control besitzt.</p>
+        <p>In meiner täglichen Entwicklungsarbeit beschäftigen mich allerdings häufig weiterführende Fragen:</p>
+        <ul>
+            <li>Wie ist dieses Control intern aufgebaut?</li>
+            <li>Von welchen Klassen erbt es?</li>
+            <li>Welche Funktionen bringt die Basisklasse bereits mit?</li>
+            <li>Wie kann ich sein Aussehen verändern, ohne sein Verhalten zu beeinflussen?</li>
+            <li>Wann benötige ich ein eigenes Control?</li>
+            <li>Wie integriere ich es sinnvoll in eine MVVM-Architektur?</li>
+            <li>Welche Fehler können dabei entstehen?</li>
+            <li>Wie kann ich das Verhalten automatisiert testen?</li>
+        </ul>
+        <p>Die Antworten auf solche Fragen finden sich häufig an unterschiedlichen Stellen.</p>
+        <p>Manchmal in der Dokumentation, manchmal im Quellcode des Frameworks, manchmal in einem GitHub-Issue und manchmal erst durch eigene Experimente.</p>
+        <p>Mein Ziel ist es, dieses Wissen an einer Stelle zusammenzuführen.</p>
+    </section>
+    <section>
+        <h2>Ein funktionierendes Beispiel reicht mir nicht</h2>
+        <p>Im Internet finden sich unzählige Codebeispiele.</p>
+        <p>Ein paar Zeilen XAML, eine Methode in C# und vielleicht noch ein Screenshot des Ergebnisses.</p>
+        <p>Für einen erfahrenen Entwickler kann das vollkommen ausreichend sein. Wer sich jedoch gerade in ein Framework einarbeitet, steht häufig vor ganz anderen Problemen.</p>
+        <p>In welche Datei gehört dieser Code?</p>
+        <p>Wo wird das ViewModel erzeugt?</p>
+        <p>Wie bekommt die View ihren DataContext?</p>
+        <p>Woher stammen die angezeigten Daten?</p>
+        <p>Welche Aufgabe übernimmt das Model?</p>
+        <p>Was muss ich selbst implementieren und was stellt mir das Framework bereits zur Verfügung?</p>
+        <p>Ein Codebeispiel, das diese Zusammenhänge nicht erklärt, setzt unter Umständen genau das Wissen voraus, das der Leser eigentlich erst erwerben möchte.</p>
+        <p>Deshalb möchte ich im UI Casebook nicht nur einzelne Codeausschnitte bereitstellen.</p>
+        <p>Die Beispiele sollen zeigen, welche Dateien zusammengehören, welche Verantwortlichkeiten sie besitzen und wie die einzelnen Komponenten miteinander verbunden sind.</p>
+        <p>Dazu gehört für mich auch ein vollständiges, ausführbares Beispielprojekt.</p>
+        <p>Denn zwischen dem Lesen eines Codebeispiels und dem tatsächlichen Ausprobieren liegt ein erheblicher Unterschied.</p>
+    </section>
+    <section>
+        <h2>Verstehen statt kopieren</h2>
+        <p>Nehmen wir als einfaches Beispiel einen Button.</p>
+        <p>Auf den ersten Blick erscheint ein Button nicht besonders erklärungsbedürftig. Man klickt darauf und eine Aktion wird ausgeführt.</p>
+        <p>Beschäftigt man sich jedoch etwas genauer damit, ergeben sich zahlreiche interessante Fragen.</p>
+        <p>Was ist der Unterschied zwischen einem Click-Event und einem Command?</p>
+        <p>Wann wird CanExecute ausgewertet?</p>
+        <p>Was passiert, wenn ein Event bereits als behandelt markiert wurde?</p>
+        <p>Wie wird der Aktivierungszustand des Buttons beeinflusst?</p>
+        <p>Wann sollte ich das bestehende Control über Styles und Templates anpassen und wann ist eine eigene Ableitung sinnvoll?</p>
+        <p>Plötzlich ist selbst ein scheinbar einfaches Steuerelement ein interessantes technisches Thema.</p>
+        <p>Und genau hier liegt für mich der Reiz.</p>
+        <p>Ich möchte nicht für jede neue Anforderung ein eigenes Control entwickeln, wenn das Framework bereits die notwendigen Möglichkeiten bietet.</p>
+        <p>Dafür muss ich diese Möglichkeiten allerdings kennen und verstehen.</p>
+        <p><strong>Wer ein Framework versteht, kann es gezielter einsetzen und muss weniger selbst implementieren.</strong></p>
+        <p>Das spart nicht nur Entwicklungszeit, sondern kann auch die Komplexität und den Wartungsaufwand einer Anwendung reduzieren.</p>
+    </section>
+    <section>
+        <h2>Nicht alles muss selbst entwickelt werden</h2>
+        <p>Eine meiner Überzeugungen in der Softwareentwicklung ist, dass wir vorhandene Technologien möglichst sinnvoll nutzen sollten.</p>
+        <p>Warum sollte ich eine Funktion selbst implementieren, wenn das verwendete Framework bereits eine geeignete und erprobte Lösung dafür besitzt?</p>
+        <p>Natürlich gibt es Situationen, in denen eine eigene Implementierung erforderlich oder sogar die bessere Entscheidung ist.</p>
+        <p>Diese Entscheidung sollte jedoch bewusst getroffen werden.</p>
+        <p>Dazu muss ich zunächst wissen, welche Möglichkeiten das Framework überhaupt bietet.</p>
+        <p>Gerade AvaloniaUI stellt mit seinem Property System, dem Binding-System, den verschiedenen Control-Typen, Styles und Templates zahlreiche Erweiterungsmöglichkeiten zur Verfügung.</p>
+        <p>Das UI Casebook soll dabei helfen, diese Möglichkeiten kennenzulernen und einzuordnen.</p>
+        <p>Nicht jedes Problem benötigt ein neues Framework, eine zusätzliche Bibliothek oder mehrere Hundert Zeilen eigenen Code.</p>
+        <p>Manchmal fehlen uns lediglich ein paar Informationen über das Werkzeug, das wir bereits verwenden.</p>
+    </section>
+    <section>
+        <h2>Beispiele müssen nachvollziehbar sein</h2>
+        <p>Ein weiterer wichtiger Punkt ist für mich die technische Verlässlichkeit der veröffentlichten Inhalte.</p>
+        <p>Ein Beispiel, das auf den ersten Blick plausibel aussieht, muss nicht zwangsläufig korrekt sein.</p>
+        <p>Ein erfolgreich kompilierter Quellcode bedeutet noch lange nicht, dass die Benutzeroberfläche tatsächlich das gewünschte Verhalten zeigt.</p>
+        <p>Und ein bestandener automatisierter Test bedeutet nicht automatisch, dass sämtliche Aspekte einer Anwendung überprüft wurden.</p>
+        <p>Deshalb unterscheidet das UI Casebook bewusst zwischen unterschiedlichen Arten technischer Nachweise:</p>
+        <ul>
+            <li>Prüfung anhand des Framework-Quellcodes.</li>
+            <li>Erfolgreiche Kompilierung.</li>
+            <li>Automatisierte Tests.</li>
+            <li>Headless-Tests.</li>
+            <li>Native Ausführung und Überprüfung der Benutzeroberfläche.</li>
+        </ul>
+        <p>Es soll nachvollziehbar sein, welche Aussagen tatsächlich überprüft wurden und wo noch Einschränkungen bestehen.</p>
+        <p>Ein Headless-Test kann beispielsweise das Verhalten eines Bindings oder Commands überprüfen. Damit ist aber nicht automatisch nachgewiesen, dass sich ein natives Fenster auf allen unterstützten Betriebssystemen hinsichtlich Fokus, Darstellung und Bedienung korrekt verhält.</p>
+        <p>Diese Unterscheidung ist mir wichtig.</p>
+        <p>Ich möchte lieber eine technische Einschränkung offen dokumentieren, als dem Leser eine Sicherheit zu vermitteln, die tatsächlich nicht vorhanden ist.</p>
+    </section>
+    <section>
+        <h2>Ein Nachschlagewerk für Menschen und künstliche Intelligenz</h2>
+        <p>Das UI Casebook hat für mich noch eine weitere Dimension.</p>
+        <p>Durch meine intensive Beschäftigung mit KI-gestützter Softwareentwicklung stellt sich zunehmend die Frage, wie wir einer künstlichen Intelligenz zuverlässiges technisches Wissen zur Verfügung stellen können.</p>
+        <p>Ein Coding-Agent kann innerhalb kurzer Zeit eine Benutzeroberfläche generieren.</p>
+        <p>Doch verwendet er dabei tatsächlich die Möglichkeiten des Frameworks?</p>
+        <p>Berücksichtigt er die eingesetzte Version?</p>
+        <p>Kennt er die vorhandenen Controls und deren Erweiterungsmöglichkeiten?</p>
+        <p>Oder implementiert er Funktionen selbst, die bereits existieren?</p>
+        <p>Eine KI kann nur sinnvoll mit Informationen arbeiten, die ihr zur Verfügung stehen oder die sie zuverlässig ermitteln kann.</p>
+        <p>Deshalb möchte ich das UI Casebook nicht ausschließlich als Website für menschliche Entwickler betrachten.</p>
+        <p>Die Inhalte werden so strukturiert, dass sie auch von Werkzeugen und KI-Agenten gezielt durchsucht und verarbeitet werden können.</p>
+        <p>Dazu gehören unter anderem:</p>
+        <ul>
+            <li>Eindeutige Kennzeichnungen der einzelnen Beispiele.</li>
+            <li>Strukturierte Metadaten.</li>
+            <li>Angaben zur verwendeten Avalonia-Version.</li>
+            <li>Verweise auf die ursprünglichen Quellen.</li>
+            <li>Lizenzinformationen.</li>
+            <li>Dokumentierte Prüfstände.</li>
+            <li>Vollständige Beispielprojekte.</li>
+        </ul>
+        <p>Eine strukturierte Suche über einen maschinenlesbaren Katalog ist bereits Bestandteil des Projekts.</p>
+        <p>Perspektivisch möchte ich auch untersuchen, wie sich dieses Wissen über MCP oder RAG gezielt für Coding-Agenten bereitstellen lässt.</p>
+        <p>Dabei geht es mir nicht darum, möglichst viele Informationen in das Kontextfenster eines Sprachmodells zu kopieren.</p>
+        <p>Vielmehr soll ein Agent genau die Informationen erhalten, die er für seine aktuelle Aufgabe benötigt.</p>
+        <p>Das UI Casebook soll damit langfristig nicht nur ein Nachschlagewerk für mich und andere Entwickler sein, sondern möglicherweise auch eine zuverlässige Wissensquelle für unsere digitalen Kollegen.</p>
+    </section>
+    <section>
+        <h2>Auch die Entstehung des Projekts ist ein Experiment</h2>
+        <p>Eine Besonderheit des UI Casebooks ist die Art und Weise, wie es entsteht.</p>
+        <p>Ich nutze das Projekt gleichzeitig als Experiment zur weitgehend autonomen Zusammenarbeit mit künstlicher Intelligenz.</p>
+        <p>Mein KI-Assistent Dot übernimmt große Teile der Recherche, der Erstellung technischer Inhalte, der Implementierung von Beispielen und der Weiterentwicklung des Projekts.</p>
+        <p>Ich gebe die grundlegende Zielsetzung, meine Qualitätsvorstellungen und die Richtung vor. Wenn mir etwas auffällt oder bestimmte Aspekte nicht meinen Vorstellungen entsprechen, bringe ich entsprechende Änderungswünsche ein.</p>
+        <p>Die laufende Organisation, Bearbeitung der Aufgaben und technische Prüfung soll der Assistent weitgehend eigenständig übernehmen.</p>
+        <p>Dabei geht es nicht einfach darum, möglichst viele Artikel zu erzeugen.</p>
+        <p>Es geht darum, ein langfristig wachsendes technisches Projekt mit nachvollziehbaren Quellen, überprüfbaren Ergebnissen, Entwicklungsrichtlinien und einer konsistenten Struktur aufzubauen.</p>
+        <p>Für mich ist das gleichzeitig eine interessante Untersuchung der Frage, inwieweit künstliche Intelligenz solche Aufgaben bereits heute selbstständig übernehmen kann.</p>
+        <p>Das UI Casebook ist somit nicht nur eine Wissenssammlung über AvaloniaUI.</p>
+        <p>Es ist auch ein praktisches Experiment im Bereich Agentic AI Engineering.</p>
+    </section>
+    <section>
+        <h2>Warum ich das Wissen öffentlich zur Verfügung stelle</h2>
+        <p>Ursprünglich hätte ich das UI Casebook auch ausschließlich für mich selbst aufbauen können.</p>
+        <p>Doch welchen Vorteil hätte es, wenn ich dieses Wissen für mich behalte?</p>
+        <p>Andere Entwickler beschäftigen sich möglicherweise mit denselben Fragen. Vielleicht stehen sie gerade vor einem Problem, für das sich in meiner Sammlung bereits eine Erklärung oder ein Beispiel befindet.</p>
+        <p>Vielleicht entdecken sie aber auch einen Fehler in einem Artikel oder kennen eine wesentlich bessere Lösung.</p>
+        <p>Genau das macht für mich den Wert eines öffentlich zugänglichen Projekts aus.</p>
+        <p>Ich möchte keine Informationen hinter einer Registrierung verstecken. Niemand soll mir folgen, einen Beitrag kommentieren oder persönliche Daten hinterlassen müssen, um Zugang zu diesem Wissen zu erhalten.</p>
+        <p>Die Inhalte sollen frei zugänglich sein.</p>
+        <p>Deshalb stelle ich das UI Casebook unter der MIT-Lizenz zur Verfügung. Bei übernommenen Beispielen und ausgelieferten Komponenten wird zusätzlich auf deren Herkunft und Lizenzierung geachtet.</p>
+        <p>Das Projekt ist unabhängig und versteht sich als Ergänzung zur offiziellen Avalonia-Dokumentation, nicht als deren Ersatz.</p>
+        <p>Über Fehlerberichte, Verbesserungsvorschläge, neue Beispiele und eigene Beiträge anderer Entwickler würde ich mich freuen.</p>
+    </section>
+    <section>
+        <h2>Warum Deutsch und Englisch?</h2>
+        <p>Auch die zweisprachige Ausrichtung des Projekts ist eine bewusste Entscheidung.</p>
+        <p>Viele technische Informationen stehen ausschließlich in englischer Sprache zur Verfügung.</p>
+        <p>Das ist in der Softwareentwicklung üblich und grundsätzlich auch sinnvoll.</p>
+        <p>Trotzdem kann es gerade beim Erlernen neuer Technologien hilfreich sein, komplexe technische Zusammenhänge zunächst in der eigenen Muttersprache erklärt zu bekommen.</p>
+        <p>Deshalb möchte ich das UI Casebook sowohl auf Deutsch als auch auf Englisch zur Verfügung stellen.</p>
+        <p>Technische Bezeichner, Klassennamen, Methoden und Programmierschnittstellen bleiben selbstverständlich unverändert.</p>
+        <p>Es geht mir nicht darum, etablierte Fachbegriffe zwanghaft zu übersetzen.</p>
+        <p>Es geht darum, technische Zusammenhänge verständlich zu vermitteln und möglichst vielen Entwicklern den Zugang zu ermöglichen.</p>
+    </section>
+    <section>
+        <h2>Was aus dem UI Casebook einmal werden soll</h2>
+        <p>Ich betrachte das Projekt nicht als abgeschlossenes Buch, das irgendwann fertig geschrieben ist.</p>
+        <p>Frameworks entwickeln sich weiter. Neue Controls entstehen, bestehende Funktionen verändern sich und neue Erkenntnisse kommen hinzu.</p>
+        <p>Deshalb soll auch das UI Casebook kontinuierlich wachsen.</p>
+        <p>Neben den Grundlagen und der Referenz vorhandener Controls möchte ich insbesondere praxisorientierte Beispiele aufnehmen, die typische Probleme aus der Entwicklung von Desktop-Anwendungen behandeln.</p>
+        <p>Dazu gehören beispielsweise Dialoge, Validierung, asynchrone Vorgänge, Tabellen, Auswahlmechanismen, wiederverwendbare Komponenten und der Umgang mit Darstellungszuständen.</p>
+        <p>Dabei soll nicht die Anzahl der veröffentlichten Artikel entscheidend sein.</p>
+        <p>Entscheidend ist, ob ein Entwickler mit einer konkreten Fragestellung auf das UI Casebook zugreifen, eine verständliche Antwort finden und diese anschließend praktisch nachvollziehen kann.</p>
+    </section>
+    <section>
+        <h2>Mein Fazit</h2>
+        <p>Maik’s UI Casebook ist aus meiner eigenen Neugier und meinem Wunsch entstanden, technische Zusammenhänge besser zu verstehen.</p>
+        <p>Ich möchte nicht einfach nur Benutzeroberflächen entwickeln können.</p>
+        <p>Ich möchte verstehen, welche Möglichkeiten mir das Framework bietet, warum bestimmte Dinge so funktionieren, wie sie funktionieren, und wie ich dieses Wissen für wartbare und verständliche Software einsetzen kann.</p>
+        <p>Gleichzeitig möchte ich verhindern, dass einmal erarbeitetes Wissen wieder verloren geht oder bei jeder neuen Anwendung erneut erarbeitet werden muss.</p>
+        <p>Wenn daraus ein Nachschlagewerk entsteht, das auch anderen Entwicklern hilft, freue ich mich darüber.</p>
+        <p>Und wenn zukünftig sogar künstliche Intelligenz auf dieses Wissen zurückgreifen kann, um bessere und nachvollziehbarere Software zu entwickeln, hat das Projekt einen weiteren wichtigen Zweck erfüllt.</p>
+        <p><strong>Für mich ist ein gutes Codebeispiel nicht einfach eines, das funktioniert. Es ist eines, nach dessen Betrachtung ich verstanden habe, warum es funktioniert.</strong></p>
+        <hr>
+    </section>
+    <section>
+        <h2>Maik’s UI Casebook</h2>
+        <ul>
+            <li><a href="https://maikho.github.io/Maiks-UI-Casebook/de/">Deutsche Website</a></li>
+            <li><a href="https://maikho.github.io/Maiks-UI-Casebook/en/">Englische Website</a></li>
+            <li><a href="https://github.com/MaikHo/Maiks-UI-Casebook">GitHub-Repository</a></li>
+            <li><a href="https://github.com/MaikHo/Maiks-UI-Casebook/tree/main/examples">Ausführbare Beispielprojekte</a></li>
+            <li><a href="https://github.com/MaikHo/Maiks-UI-Casebook/issues">Fehler und Verbesserungsvorschläge</a></li>
+            <li><a href="https://github.com/MaikHo/Maiks-UI-Casebook/blob/main/CONTRIBUTING.md">Selbst einen Artikel beitragen</a></li>
+        </ul>
+        <p>Kostenlos, öffentlich zugänglich und unter der MIT-Lizenz.</p>
+    </section>
+        <p><a href="/blog.html">Zurück zum Blog</a></p>
+    </article>
+</main>
+<footer class="site-footer">
+    <div class="site-wrap">
+        <p>© 2026 Maik Hoffmann</p>
+        <p><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></p>
+    </div>
+</footer>
+</body>
+</html>
